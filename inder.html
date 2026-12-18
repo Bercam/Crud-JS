@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gerenciador</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div>
+        <h2>Gerenciador de caixar</h2>
+
+        
+
+        <div>
+            <label>Digite posicao da caixa (somente para deletar e atualizar): <input type="number"  id="posicao"></label>
+            <br>
+            <label>Digite o valor (somente necessario para autualizar e Adicionar): <input type="number" id="valor"></label>
+            <br>
+            <button id="btn-adicionar">Adicionar Caixa</button>
+            <button id="btn-remover">Remover Caixa da posicao selecionada</button>
+            <button id="btn-atualizar">atualizar Caixa da posicao selecionada</button>
+        </div>
+        <div>
+            <h3>Caixas:</h3>
+            <ul id="lista-resultados"></ul>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>

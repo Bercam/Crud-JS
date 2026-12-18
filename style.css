@@ -1,0 +1,26 @@
+#lista-resultados {
+    display: flex;
+    flex-direction: row;    /* Preenche da esquerda para a direita (padrão) */
+    flex-wrap: wrap;        /* Quebra para a linha de baixo ao atingir a borda direita */
+    
+    gap: 12px 35px;         /* 12px entre linhas (vertical), 35px entre itens (horizontal) */
+    padding-left: 20px;
+    max-width: 100%;        /* Garante que não ultrapasse a largura da tela */
+}
+
+#lista-resultados li {
+    border: 2px solid #333;
+    border-radius: 0; 
+
+    /* Deixa o formato da caixa quadrado (mesma largura e altura) */
+    width: 80px;
+    height: 80px;
+
+    /* Centraliza o número no meio do quadrado */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+    font-weight: bold;
+    font-size: 18px; /* Mantém os itens alinhados em colunas visuais */
+}
